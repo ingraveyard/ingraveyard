@@ -26,13 +26,13 @@ Lightweight software for Android TV, Windows PC diagnostics and everyday device 
 
 ### Luma Glass
 
-<img src="https://raw.githubusercontent.com/ingraveyard/luma-glass/main/docs/Luma-1.1.png" width="100%" alt="Luma Glass — главный экран"/>
+<img src="https://raw.githubusercontent.com/ingraveyard/luma-glass/v1.2/docs/Luma-1.2.png" width="100%" alt="Luma Glass — главный экран"/>
 
-![Version](https://img.shields.io/badge/v1.1-9a7aff?style=flat-square) ![Android](https://img.shields.io/badge/Android-8%2B-3b465b?style=flat-square)
+![Version](https://img.shields.io/badge/v1.2-9a7aff?style=flat-square) ![Android](https://img.shields.io/badge/Android-8%2B-3b465b?style=flat-square)
 
-Минималистичный лаунчер со стеклянными плитками, избранным и управлением пультом. Без рекламы и фоновых служб.
+Минималистичный лаунчер со стеклянными плитками, избранным и управлением пультом. Без рекламы и фоновых служб. Маскот Luma можно скрыть в настройках.
 
-<a href="https://github.com/ingraveyard/luma-glass/releases/download/v1.1/Luma-1.1.apk"><img alt="Скачать APK" src="https://img.shields.io/badge/↓_Скачать-APK-8356da?style=for-the-badge"/></a>
+<a href="https://github.com/ingraveyard/luma-glass/releases/download/v1.2/Luma-1.2.apk"><img alt="Скачать APK" src="https://img.shields.io/badge/↓_Скачать-APK-8356da?style=for-the-badge"/></a>
 
 [Репозиторий](https://github.com/ingraveyard/luma-glass) · [Все версии](https://github.com/ingraveyard/luma-glass/releases)
 
@@ -41,13 +41,13 @@ Lightweight software for Android TV, Windows PC diagnostics and everyday device 
 
 ### Luma TV Check
 
-<img src="https://raw.githubusercontent.com/ingraveyard/luma-tv-check/main/screenshots/home.png" width="100%" alt="Luma TV Check — диагностика"/>
+<img src="https://raw.githubusercontent.com/ingraveyard/luma-tv-check/v1.1/screenshots/home.png" width="100%" alt="Luma TV Check — диагностика"/>
 
-![Version](https://img.shields.io/badge/v1.0-Beta-9a7aff?style=flat-square) ![Android](https://img.shields.io/badge/Android-8%2B-3b465b?style=flat-square)
+![Version](https://img.shields.io/badge/v1.1-9a7aff?style=flat-square) ![Android](https://img.shields.io/badge/Android-8%2B-3b465b?style=flat-square)
 
-Офлайн-диагностика телевизора: битые пиксели, равномерность экрана, тестовые шаблоны, стереозвук и информация об устройстве.
+Офлайн-диагностика телевизора: битые пиксели, равномерность экрана, тестовые шаблоны, стереозвук и информация об устройстве. Маскот только на главном экране.
 
-<a href="https://github.com/ingraveyard/luma-tv-check/releases/download/v1.0/Luma-TV-Check-1.0.apk"><img alt="Скачать APK" src="https://img.shields.io/badge/↓_Скачать-APK-8356da?style=for-the-badge"/></a>
+<a href="https://github.com/ingraveyard/luma-tv-check/releases/download/v1.1/Luma-TV-Check-1.1.apk"><img alt="Скачать APK" src="https://img.shields.io/badge/↓_Скачать-APK-8356da?style=for-the-badge"/></a>
 
 [Репозиторий](https://github.com/ingraveyard/luma-tv-check) · [Все версии](https://github.com/ingraveyard/luma-tv-check/releases)
 
@@ -61,8 +61,8 @@ Lightweight software for Android TV, Windows PC diagnostics and everyday device 
 
 | Устройство | Инструмент | Статус |
 | :--- | :--- | :--- |
-| Android TV / Google TV | [Luma TV Check](https://github.com/ingraveyard/luma-tv-check) | 1.0 Beta |
-| ПК / монитор / ноутбук | [Luma PC Check](https://github.com/ingraveyard/luma-pc-check) | 1.0 Beta |
+| Android TV / Google TV | [Luma TV Check](https://github.com/ingraveyard/luma-tv-check) | 1.1 |
+| ПК / монитор / ноутбук | [Luma PC Check](https://github.com/ingraveyard/luma-pc-check) | 1.1 Beta |
 
 ## 💻 Windows / PC
 
@@ -70,19 +70,19 @@ Lightweight software for Android TV, Windows PC diagnostics and everyday device 
 
 <table><tr><td width="56%" valign="top">
 
-<img src="https://raw.githubusercontent.com/ingraveyard/luma-pc-check/v1.0/screenshots/dashboard.png" width="100%" alt="Luma PC Check — главная панель"/>
+<img src="https://raw.githubusercontent.com/ingraveyard/luma-pc-check/v1.1/screenshots/dashboard.png" width="100%" alt="Luma PC Check — главная панель"/>
 
 </td><td valign="top">
 
-![Version](https://img.shields.io/badge/v1.0-Beta-9a7aff?style=flat-square) ![Windows](https://img.shields.io/badge/Windows-10%2F11-3b465b?style=flat-square)
+![Version](https://img.shields.io/badge/v1.1-Beta-9a7aff?style=flat-square) ![Windows](https://img.shields.io/badge/Windows-10%2F11-3b465b?style=flat-square)
 
 Портативная диагностика ПК, ноутбуков и мониторов: экран, клавиатура, батарея, звук, камера, микрофон, характеристики и драйверы. Ссылки на официальную поддержку и локальный JSON-отчёт. Без автоматической установки драйверов.
 
-<a href="https://github.com/ingraveyard/luma-pc-check/releases/download/v1.0/Luma-PC-Check-1.0-Beta-portable.zip"><img alt="Скачать portable ZIP" src="https://img.shields.io/badge/↓_Скачать-Portable_ZIP-8356da?style=for-the-badge"/></a>
+<a href="https://github.com/ingraveyard/luma-pc-check/releases/download/v1.1/Luma-PC-Check-1.1-Beta-portable.zip"><img alt="Скачать portable ZIP" src="https://img.shields.io/badge/↓_Скачать-Portable_ZIP-8356da?style=for-the-badge"/></a>
 
 [Репозиторий](https://github.com/ingraveyard/luma-pc-check) · [Все версии](https://github.com/ingraveyard/luma-pc-check/releases)
 
-Первый выпуск: unsigned EXE, Windows 10/11 x64, .NET Framework 4.8. Проверки реальных устройств — в документации.
+Beta: unsigned EXE, Windows 10/11 x64, .NET Framework 4.8. Проверки реальных устройств — в документации.
 
 </td></tr></table>
 
