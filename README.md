@@ -1,16 +1,94 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ingraveyard/ingraveyard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/banner.svg" width="100%" alt="INGRAVEYARD · Independent software"/>
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Лёгкие приложения. Практичные инструменты. Продуманный интерфейс.**
+
+Lightweight software for Android TV, display diagnostics and everyday device setup.
+
+[![Android TV](https://img.shields.io/badge/Android%20TV-Open%20source-8c68df?style=flat-square&logo=android&logoColor=white)](#-android-tv)
+[![Releases](https://img.shields.io/badge/Builds-Download%20APK-9a7aff?style=flat-square&logo=github&logoColor=white)](#-android-tv)
+[![Utility](https://img.shields.io/badge/Utility-Catalog-51426e?style=flat-square&logo=github&logoColor=white)](#-utility)
+
+[Android TV](#-android-tv) · [Диагностика](#-диагностика) · [Windows и ПК](#-windows--pc) · [Utility](#-utility)
+
+</div>
+
+---
+
+## 📺 Android TV
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Luma Glass
+
+<img src="https://raw.githubusercontent.com/ingraveyard/luma-glass/main/docs/Luma-1.1.png" width="100%" alt="Luma Glass — главный экран"/>
+
+![Version](https://img.shields.io/badge/v1.1-9a7aff?style=flat-square) ![Android](https://img.shields.io/badge/Android-8%2B-3b465b?style=flat-square)
+
+Минималистичный лаунчер со стеклянными плитками, избранным и управлением пультом. Без рекламы и фоновых служб.
+
+<a href="https://github.com/ingraveyard/luma-glass/releases/download/v1.1/Luma-1.1.apk"><img alt="Скачать APK" src="https://img.shields.io/badge/↓_Скачать-APK-8356da?style=for-the-badge"/></a>
+
+[Репозиторий](https://github.com/ingraveyard/luma-glass) · [Все версии](https://github.com/ingraveyard/luma-glass/releases)
+
+</td>
+<td width="50%" valign="top">
+
+### Luma TV Check
+
+<img src="https://raw.githubusercontent.com/ingraveyard/luma-tv-check/main/screenshots/home.png" width="100%" alt="Luma TV Check — диагностика"/>
+
+![Version](https://img.shields.io/badge/v1.0-Beta-9a7aff?style=flat-square) ![Android](https://img.shields.io/badge/Android-8%2B-3b465b?style=flat-square)
+
+Офлайн-диагностика телевизора: битые пиксели, равномерность экрана, тестовые шаблоны, стереозвук и информация об устройстве.
+
+<a href="https://github.com/ingraveyard/luma-tv-check/releases/download/v1.0/Luma-TV-Check-1.0.apk"><img alt="Скачать APK" src="https://img.shields.io/badge/↓_Скачать-APK-8356da?style=for-the-badge"/></a>
+
+[Репозиторий](https://github.com/ingraveyard/luma-tv-check) · [Все версии](https://github.com/ingraveyard/luma-tv-check/releases)
+
+</td>
+</tr>
+</table>
+
+> Назначение стороннего главного экрана в Luma Glass зависит от прошивки телевизора. Совместимость и ограничения каждого приложения описаны в его репозитории.
+
+## 🖥️ Диагностика
+
+| Устройство | Инструмент | Статус |
+| :--- | :--- | :--- |
+| Android TV / Google TV | [Luma TV Check](https://github.com/ingraveyard/luma-tv-check) | 1.0 Beta |
+| Монитор / ноутбук | Инструменты проверки для ПК | Планируются |
+
+## 💻 Windows / PC
+
+Раздел для собственных приложений Windows и инструментов предпродажной проверки компьютеров и ноутбуков. Пока опубликованных выпусков нет.
+
+## 🧰 Utility
+
+**Сторонние приложения для настройки техники — в одном каталоге.**
+
+Файловые менеджеры, видеоплееры, браузеры и сетевые инструменты, сгруппированные по назначению. Официальные источники и разрешённые зеркала APK с указанием авторства и контрольных сумм.
+
+[![Каталог](https://img.shields.io/badge/Открыть-каталог-8356da?style=for-the-badge)](https://github.com/ingraveyard/Utility)
+[![Загрузки](https://img.shields.io/badge/Скачать-Releases-443269?style=for-the-badge)](https://github.com/ingraveyard/Utility/releases)
+
+Utility содержит **стороннее ПО**, а не собственные разработки Luma.
+
+---
+
+### Release philosophy
+
+- **1.0 Beta** — первый публичный выпуск приложения.
+- **Versioned updates** — готовые установщики, описание изменений и контрольные суммы.
+- **Transparent testing** — отдельно указываются проверенные сценарии и ограничения совместимости.
+
+<div align="center">
+
+**INGRAVEYARD / LUMA** · Independent software &amp; device utilities
+
+</div>
