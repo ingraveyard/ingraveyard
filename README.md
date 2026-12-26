@@ -8,7 +8,7 @@
 
 Lightweight software for Android TV, display diagnostics and everyday device setup.
 
-[![Android TV](https://img.shields.io/badge/Android%20TV-Open%20source-8c68df?style=flat-square&logo=android&logoColor=white)](#-android-tv)
+[![Android TV](https://img.shields.io/badge/Android%20TV-Source%20available-8c68df?style=flat-square&logo=android&logoColor=white)](#-android-tv)
 [![Releases](https://img.shields.io/badge/Builds-Download%20APK-9a7aff?style=flat-square&logo=github&logoColor=white)](#-android-tv)
 [![Utility](https://img.shields.io/badge/Utility-Catalog-51426e?style=flat-square&logo=github&logoColor=white)](#-utility)
 
@@ -78,6 +78,17 @@ Lightweight software for Android TV, display diagnostics and everyday device set
 [![Загрузки](https://img.shields.io/badge/Скачать-Releases-443269?style=for-the-badge)](https://github.com/ingraveyard/Utility/releases)
 
 Utility содержит **стороннее ПО**, а не собственные разработки Luma.
+
+---
+
+## 💜 Support development / Поддержать разработку
+
+Приложения Luma доступны бесплатно. Добровольная поддержка помогает развивать следующие версии, тестировать новые устройства и выпускать обновления.
+
+[![Support Luma](https://img.shields.io/badge/♥_Support_Luma-Boosty-8356da?style=for-the-badge)](https://boosty.to/ingraveyard/donate)
+[![Devlog](https://img.shields.io/badge/Read-Devlog-443269?style=for-the-badge)](https://boosty.to/ingraveyard)
+
+Новости, патчи и результаты тестирования — в блоге на Boosty.
 
 ---
 
