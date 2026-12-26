@@ -6,10 +6,10 @@
 
 **Лёгкие приложения. Практичные инструменты. Продуманный интерфейс.**
 
-Lightweight software for Android TV, display diagnostics and everyday device setup.
+Lightweight software for Android TV, Windows PC diagnostics and everyday device setup.
 
 [![Android TV](https://img.shields.io/badge/Android%20TV-Source%20available-8c68df?style=flat-square&logo=android&logoColor=white)](#-android-tv)
-[![Releases](https://img.shields.io/badge/Builds-Download%20APK-9a7aff?style=flat-square&logo=github&logoColor=white)](#-android-tv)
+[![Releases](https://img.shields.io/badge/Builds-Download-9a7aff?style=flat-square&logo=github&logoColor=white)](#-android-tv)
 [![Utility](https://img.shields.io/badge/Utility-Catalog-51426e?style=flat-square&logo=github&logoColor=white)](#-utility)
 
 [Android TV](#-android-tv) · [Диагностика](#-диагностика) · [Windows и ПК](#-windows--pc) · [Utility](#-utility)
@@ -62,11 +62,29 @@ Lightweight software for Android TV, display diagnostics and everyday device set
 | Устройство | Инструмент | Статус |
 | :--- | :--- | :--- |
 | Android TV / Google TV | [Luma TV Check](https://github.com/ingraveyard/luma-tv-check) | 1.0 Beta |
-| Монитор / ноутбук | Инструменты проверки для ПК | Планируются |
+| ПК / монитор / ноутбук | [Luma PC Check](https://github.com/ingraveyard/luma-pc-check) | 1.0 Beta |
 
 ## 💻 Windows / PC
 
-Раздел для собственных приложений Windows и инструментов предпродажной проверки компьютеров и ноутбуков. Пока опубликованных выпусков нет.
+### Luma PC Check
+
+<table><tr><td width="56%" valign="top">
+
+<img src="https://raw.githubusercontent.com/ingraveyard/luma-pc-check/v1.0/screenshots/dashboard.png" width="100%" alt="Luma PC Check — главная панель"/>
+
+</td><td valign="top">
+
+![Version](https://img.shields.io/badge/v1.0-Beta-9a7aff?style=flat-square) ![Windows](https://img.shields.io/badge/Windows-10%2F11-3b465b?style=flat-square)
+
+Портативная диагностика ПК, ноутбуков и мониторов: экран, клавиатура, батарея, звук, камера, микрофон, характеристики и драйверы. Ссылки на официальную поддержку и локальный JSON-отчёт. Без автоматической установки драйверов.
+
+<a href="https://github.com/ingraveyard/luma-pc-check/releases/download/v1.0/Luma-PC-Check-1.0-Beta-portable.zip"><img alt="Скачать portable ZIP" src="https://img.shields.io/badge/↓_Скачать-Portable_ZIP-8356da?style=for-the-badge"/></a>
+
+[Репозиторий](https://github.com/ingraveyard/luma-pc-check) · [Все версии](https://github.com/ingraveyard/luma-pc-check/releases)
+
+Первый выпуск: unsigned EXE, Windows 10/11 x64, .NET Framework 4.8. Проверки реальных устройств — в документации.
+
+</td></tr></table>
 
 ## 🧰 Utility
 
