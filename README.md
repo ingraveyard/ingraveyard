@@ -86,6 +86,12 @@ Beta: unsigned EXE, Windows 10/11 x64, .NET Framework 4.8. Проверки ре
 
 </td></tr></table>
 
+### [Luma App Installer](https://github.com/ingraveyard/luma-app-installer)
+
+Установка приложений через WinGet для Windows 10/11 x64. Четыре набора, проверка версий и скачивание установщиков с проверкой SHA-256.
+
+[Скачать 1.0 Beta r2 · EXE и SHA-256](https://github.com/ingraveyard/luma-app-installer/releases/tag/v1.0-beta) · EXE без цифровой подписи.
+
 ## 🧰 Utility
 
 **Сторонние приложения для настройки техники — в одном каталоге.**
