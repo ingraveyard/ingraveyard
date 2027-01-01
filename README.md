@@ -10,7 +10,7 @@
 
 Independent software for Android TV, Windows and everyday technology.
 
-[Сайт услуг](https://vlad-tech-portfolio.sproutingspice128.chatgpt.site/) · [Boosty](https://boosty.to/ingraveyard)
+[Сайт услуг](https://noxvector.ru/) · [Boosty](https://boosty.to/ingraveyard)
 
 [![Android TV](https://img.shields.io/badge/Android%20TV-Source%20available-ff1616?style=flat-square&logo=android&logoColor=white)](#-android-tv)
 [![Releases](https://img.shields.io/badge/Builds-Download-ff1616?style=flat-square&logo=github&logoColor=white)](#-android-tv)
