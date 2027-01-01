@@ -28,13 +28,13 @@ Independent software for Android TV, Windows and everyday technology.
 <tr>
 <td width="50%" valign="top">
 
-### Luma Glass
+### NOX Glass
 
-<img src="https://raw.githubusercontent.com/ingraveyard/luma-glass/v1.2.2/docs/Luma-1.2.png" width="100%" alt="Luma Glass — главный экран"/>
+<img src="https://raw.githubusercontent.com/ingraveyard/luma-glass/v1.2.2/docs/Luma-1.2.png" width="100%" alt="NOX Glass — главный экран"/>
 
 ![Version](https://img.shields.io/badge/v1.2.2-ff1616?style=flat-square) ![Android](https://img.shields.io/badge/Android-8%2B-383838?style=flat-square)
 
-Минималистичный лаунчер со стеклянными плитками, избранным и управлением пультом. Без рекламы и фоновых служб. Маскот Luma можно скрыть в настройках.
+Минималистичный лаунчер со стеклянными плитками, избранным и управлением пультом. Без рекламы и фоновых служб. Маскот NOX можно скрыть в настройках.
 
 <a href="https://github.com/ingraveyard/luma-glass/releases/download/v1.2.2/Luma-1.2.2.apk"><img alt="Скачать APK" src="https://img.shields.io/badge/↓_Скачать-APK-ff1616?style=for-the-badge"/></a>
 
@@ -43,9 +43,9 @@ Independent software for Android TV, Windows and everyday technology.
 </td>
 <td width="50%" valign="top">
 
-### Luma TV Check
+### NOX TV Check
 
-<img src="https://raw.githubusercontent.com/ingraveyard/luma-tv-check/v1.2.0/screenshots/home.png" width="100%" alt="Luma TV Check — диагностика"/>
+<img src="https://raw.githubusercontent.com/ingraveyard/luma-tv-check/v1.2.0/screenshots/home.png" width="100%" alt="NOX TV Check — диагностика"/>
 
 ![Version](https://img.shields.io/badge/v1.2.0-ff1616?style=flat-square) ![Android](https://img.shields.io/badge/Android-8%2B-383838?style=flat-square)
 
@@ -59,22 +59,22 @@ Independent software for Android TV, Windows and everyday technology.
 </tr>
 </table>
 
-> Назначение стороннего главного экрана в Luma Glass зависит от прошивки телевизора. Совместимость и ограничения каждого приложения описаны в его репозитории.
+> Назначение стороннего главного экрана в NOX Glass зависит от прошивки телевизора. Совместимость и ограничения каждого приложения описаны в его репозитории.
 
 ## 🖥️ Диагностика
 
 | Устройство | Инструмент | Статус |
 | :--- | :--- | :--- |
-| Android TV / Google TV | [Luma TV Check](https://github.com/ingraveyard/luma-tv-check) | 1.2.0 |
-| ПК / монитор / ноутбук | [Luma PC Check](https://github.com/ingraveyard/luma-pc-check) | 1.2.0 Beta |
+| Android TV / Google TV | [NOX TV Check](https://github.com/ingraveyard/luma-tv-check) | 1.2.0 |
+| ПК / монитор / ноутбук | [NOX PC Check](https://github.com/ingraveyard/luma-pc-check) | 1.2.0 Beta |
 
 ## 💻 Windows / PC
 
-### Luma PC Check
+### NOX PC Check
 
 <table><tr><td width="56%" valign="top">
 
-<img src="https://raw.githubusercontent.com/ingraveyard/luma-pc-check/v1.2.0/screenshots/dashboard.png" width="100%" alt="Luma PC Check — главная панель"/>
+<img src="https://raw.githubusercontent.com/ingraveyard/luma-pc-check/v1.2.0/screenshots/dashboard.png" width="100%" alt="NOX PC Check — главная панель"/>
 
 </td><td valign="top">
 
@@ -90,13 +90,13 @@ Beta: unsigned EXE, Windows 10/11 x64, .NET Framework 4.8. Проверки ре
 
 </td></tr></table>
 
-### [Luma App Installer](https://github.com/ingraveyard/luma-app-installer)
+### [NOX App Installer](https://github.com/ingraveyard/luma-app-installer)
 
 Установка приложений через WinGet для Windows 10/11 x64. Готовые и собственные наборы, режим настройки нового ПК, подтверждаемое обновление, журнал ошибок и повторов, проверка версий и скачивание установщиков с проверкой SHA-256. В каталоге Apache OpenOffice и официальный NVIDIA App.
 
 [Скачать 1.1.0 Beta · EXE и SHA-256](https://github.com/ingraveyard/luma-app-installer/releases/tag/v1.1.0-beta) · EXE без цифровой подписи.
 
-### [Luma Hub](https://github.com/ingraveyard/luma-hub)
+### [NOX Hub](https://github.com/ingraveyard/luma-hub)
 
 Центр приложений и обновлений для Windows. Единый каталог собственных утилит, подбор инструментов и проверка доступных версий.
 
@@ -111,18 +111,18 @@ Beta: unsigned EXE, Windows 10/11 x64, .NET Framework 4.8. Проверки ре
 [![Каталог](https://img.shields.io/badge/Открыть-каталог-ff1616?style=for-the-badge)](https://github.com/ingraveyard/Utility)
 [![Загрузки](https://img.shields.io/badge/Скачать-Releases-252525?style=for-the-badge)](https://github.com/ingraveyard/Utility/releases)
 
-Utility содержит **стороннее ПО**, а не собственные разработки Luma.
+Utility содержит **стороннее ПО**, а не собственные разработки NOX.
 
 ---
 
-## 🔴 Support development / Поддержать разработку
+## 🔴 Support NOX / Поддержать разработку
 
-Приложения Luma доступны бесплатно. Добровольная поддержка помогает развивать следующие версии, тестировать новые устройства и выпускать обновления.
+Приложения NOX доступны бесплатно. В предыдущих выпусках может сохраняться прежнее имя и старое имя файла до обновления сборок. Добровольная поддержка помогает развивать следующие версии, тестировать новые устройства и выпускать обновления.
 
 [![Support NOX Vector](https://img.shields.io/badge/Support_NOX_Vector-Boosty-ff1616?style=for-the-badge)](https://boosty.to/ingraveyard/donate)
 [![Devlog](https://img.shields.io/badge/Read-Devlog-252525?style=for-the-badge)](https://boosty.to/ingraveyard)
 
-Новости, патчи и результаты тестирования — в блоге на Boosty. В четырёх приложениях LUMA доступны ссылки и уменьшенный QR-код профиля [TikTok](https://www.tiktok.com/@luma.by.ingraveyard).
+Новости, патчи и результаты тестирования — в блоге на Boosty. В четырёх приложениях NOX доступны ссылки и уменьшенный QR-код профиля [TikTok](https://www.tiktok.com/@luma.by.ingraveyard).
 
 ---
 
